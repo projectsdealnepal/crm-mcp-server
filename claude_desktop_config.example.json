@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "crm": {
+      "command": "/ABSOLUTE/PATH/TO/crm-mcp-server/.venv/bin/crm-mcp",
+      "env": {
+        "CRM_DB_PATH": "/ABSOLUTE/PATH/TO/crm-mcp-server/data/crm.db",
+        "CRM_AUDIT_LOG": "/ABSOLUTE/PATH/TO/crm-mcp-server/data/audit.jsonl",
+        "CRM_READ_ONLY": "false"
+      }
+    }
+  }
+}

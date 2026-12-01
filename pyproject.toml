@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crm-mcp-server"
+version = "1.0.0"
+description = "Connect Claude, ChatGPT or any MCP client to a CRM database, safely: validated tools, read-only mode, API-key auth and an audit log."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Anand Gachhadar" }]
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "uvicorn>=0.30", "starlette>=0.40", "pydantic>=2.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "anyio>=4"]
+
+[project.scripts]
+crm-mcp = "crm_mcp.__main__:main"
+crm-mcp-seed = "crm_mcp.seed:main"
+
+[tool.setuptools]
+packages = ["crm_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
